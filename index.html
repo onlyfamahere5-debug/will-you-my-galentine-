@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will You Be My Galentine 💗</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Comic Sans MS', cursive;
+    background:#ffd6e8;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* stickers */
+.sticker{
+    position:fixed;
+    font-size:40px;
+    opacity:0.7;
+}
+.s1{top:10px;left:10px;}
+.s2{top:60px;right:20px;}
+.s3{bottom:20px;left:20px;}
+.s4{bottom:40px;right:30px;}
+
+h1{
+    margin-top:60px;
+    font-size:42px;
+    color:#d63384;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    margin:15px;
+    cursor:pointer;
+}
+
+.yes{
+    background:#ff69b4;
+    color:white;
+}
+
+.no{
+    background:#ffb6c1;
+    color:#7a003c;
+}
+
+#noMsg{
+    color:#b3005e;
+    font-size:18px;
+    margin-top:10px;
+}
+
+.gifts{
+    display:none;
+    margin-top:40px;
+}
+
+.box{
+    background:white;
+    width:90%;
+    max-width:400px;
+    margin:25px auto;
+    padding:20px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.box h2{
+    color:#d63384;
+}
+
+/* images */
+.photos img{
+    width:100%;
+    border-radius:20px;
+    margin:10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- stickers -->
+<div class="sticker s1">🧸</div>
+<div class="sticker s2">🎀</div>
+<div class="sticker s3">🌸</div>
+<div class="sticker s4">🐻</div>
+
+<h1>Will you be my Galentine? 💕</h1>
+
+<button class="yes" onclick="yesClick()">YES 💗</button>
+<button class="no" onclick="noClick()">NO 🙄</button>
+
+<div id="noMsg"></div>
+
+<!-- gifts -->
+<div class="gifts" id="gifts">
+
+    <!-- box 1 -->
+    <div class="box">
+        <h2>🎁 Gift 1</h2>
+        <p>Our Song 💞</p>
+<iframe width="100%" height="250"
+src=https://youtube.com/shorts/8rnQnUz6uA0?si=JdDv0C_r4q5NMEc5
+title="Cupid's Chokehold"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media;
+allowfullscreen>
+</iframe>
+ 
+    </div>
+
+    <!-- box 2 -->
+    <div class="box">
+        <h2>🎁 Gift 2</h2>
+        <p style="text-align:left;font-size:16px;line-height:1.6;">
+        I love you so much my bitch 💋💋<br><br>
+        You are my safe place and my comfort person 🎀<br>
+        You are the bestest person I have ever met 😭<br><br>
+        Btw tum bohot daantti ho mujhe,<br>
+        phir bhi I love you bhaiii 🩷<br><br>
+        Meri life mein koi acha banda ho na ho,<br>
+        lekin Allah ne mujhe sab se achi bandi zaroor di 😭<br><br>
+        Meri zindagi ki agar koi ghalti ho,<br>
+        toh tum meri best wali ghalti ho yaar 💗<br><br>
+        Jo bhi meri life se chala jaye,<br>
+        bas tum kabhi mat jana please 😭<br>
+        I want you forever in my life 🫶<br><br>
+        Thank you meri har ghalti maaf karne ke liye,<br>
+        hamesha support karne ke liye bhaiii 💞<br><br>
+        Tum bohot pretty, gorgeous, cute<br>
+        aur meri zindagi ke liye Allah ki blessing ho 🎀<br><br>
+        Aur haan bhaiii, shaadi zaroor karna<br>
+        kyun ke mujhe tumhari shaadi mein dance karna hai 💒😋<br><br>
+        Aur mujhe kabhi chhorna mat, samjhi?<br>
+        Aur thori tameez bhi rakha karo 😤<br>
+        especially girls ke saath 😌💗<br><br>
+        I love you sooo much Zainab 🩷🎀
+        </p>
+    </div>
+
+    <!-- box 3 -->
+    <div class="box">
+        <h2>🎁 Gift 3</h2>
+        <div class="photos">
+            <img src="pic1.jpg">
+            <img src="pic2.jpg">
+            <img src="pic3.jpg">
+            <img src="pic4.jpg">
+            <img src="pic5.jpg">
+            <img src="pic6.jpg">
+            <img src="pic7.jpg">
+            <img src="pic8.jpg">
+        </div>
+    </div>
+
+</div>
+
+<script>
+let msgs = [
+ "I can't accept it 😤",
+ "Think again 🙄",
+ "Wrong answer 😏",
+ "Try once more 💭"
+];
+
+function noClick(){
+    let m = msgs[Math.floor(Math.random()*msgs.length)];
+    document.getElementById("noMsg").innerText = m;
+}
+
+function yesClick(){
+    document.getElementById("gifts").style.display="block";
+    document.getElementById("noMsg").innerText="";
+}
+</script>
+
+</body>
+</html>
